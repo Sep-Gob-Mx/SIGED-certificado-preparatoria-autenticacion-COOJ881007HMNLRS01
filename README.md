@@ -1,0 +1,2 @@
+# SIGED-certificado-preparatoria-autenticacion-COOJ881007HMNLRS01
+COOJ881007HMNLRS01
